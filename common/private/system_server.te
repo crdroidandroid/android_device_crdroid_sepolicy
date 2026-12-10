@@ -49,3 +49,4 @@ allow system_server ax_sandbox_vault_file:file create_file_perms;
 
 # Let system server set vbmeta prop
 set_prop(system_server, bootloader_prop)
+add_service(system_server, trickystore_cert_processor_service)

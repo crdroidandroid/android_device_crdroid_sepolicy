@@ -22,3 +22,6 @@ type theme_engine_service, system_api_service, system_server_service, service_ma
 
 # Game space
 type game_space_service, system_api_service, system_server_service, service_manager_type;
+
+# TrickyStore certificate post-processor (registered by system_server, used by keystore)
+type trickystore_cert_processor_service, system_server_service, service_manager_type;
