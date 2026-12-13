@@ -1,0 +1,6 @@
+# Diagnostics
+r_dir_file(system_app, sysfs_battery_supply)
+r_dir_file(system_app, sysfs_devfreq)
+r_dir_file(system_app, sysfs_kgsl)
+r_dir_file(system_app, sysfs_scsi_host)
+allow system_app vendor_sysfs_kgsl_gpuclk:file r_file_perms;

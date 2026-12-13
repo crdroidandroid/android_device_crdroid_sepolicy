@@ -29,3 +29,16 @@ allow system_app system_data_file:dir r_dir_perms;
 allow system_app system_data_file:file r_file_perms;
 allow system_app system_userdir_file:dir r_dir_perms;
 allow system_app system_userdir_file:file r_file_perms;
+
+# Diagnostics
+allow system_app proc_diskstats:file r_file_perms;
+allow system_app proc_drop_caches:file w_file_perms;
+allow system_app proc_loadavg:file r_file_perms;
+allow system_app proc_pressure_cpu:file r_file_perms;
+allow system_app proc_pressure_io:file r_file_perms;
+allow system_app proc_pressure_mem:file r_file_perms;
+allow system_app proc_stat:file r_file_perms;
+allow system_app proc_uid_cputime_showstat:file r_file_perms;
+r_dir_file(system_app, sysfs_block)
+r_dir_file(system_app, sysfs_thermal)
+r_dir_file(system_app, sysfs_zram)
